@@ -124,7 +124,8 @@
     function render(events) {
       eventCount.textContent =
         `${events.length} show` +
-        `${events.length === 1 ? "" : "s"}`;
+        `${events.length === 1 ? "" : "s"}` +
+        ` in the last 12 months`;
 
       if (!events.length) {
         eventsContainer.textContent =
