@@ -1,3 +1,5 @@
+// TODO: This file was used with BandsInTown to load gigs since 2016. However, BiT has changed their API to only allow gigs for the last 12 months. This file may be used as a template when the BandsInTown API call can be replaced with data that we store ourselves.
+
 (() => {
   // -------------------------
   // Configuration
@@ -81,6 +83,7 @@
     async function loadEvents() {
       const artist = encodeURIComponent(ARTIST);
 
+      // TODO: replace with URL that will return same JSON format as BandsInTown, but hosted elsewhere
       const url =
         `https://rest.bandsintown.com/artists/${artist}/events` +
         `?app_id=${APP_ID}` +
