@@ -10,7 +10,7 @@
     "united states": "USA"
   };
 
-  const EARLIEST_DATE = "2010-01-01";
+  const EARLIEST_DATE = "2016-01-01";
 
   // -------------------------
   // Initialize
