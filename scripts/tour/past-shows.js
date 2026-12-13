@@ -67,7 +67,7 @@
 
     async function loadEvents() {
       try {
-        const response = await fetch("../data/events.json");
+        const response = await fetch("https://raw.githubusercontent.com/esmith80/derinaharvey.com/main/data/events.json");
 
         if (!response.ok) {
           throw new Error(
