@@ -8,8 +8,6 @@
     "united states": "USA"
   };
 
-  const EARLIEST_DATE = "2016-01-01";
-
   // -------------------------
   // Initialize
   // -------------------------
@@ -83,7 +81,12 @@
 
         allEvents = data.filter((event) => {
           const eventDate = new Date(event.datetime);
-          return eventDate >= new Date(EARLIEST_DATE);
+          // Expect an EARLIEST_DATE to be defined directly in Bandzoogle HTML snippet
+          if (!window.EARLIEST_DATE) {
+            return true; // No date filter: show all available events
+          }
+
+          return eventDate >= new Date(window.EARLIEST_DATE);
         });
 
         prepareEvents();
