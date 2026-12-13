@@ -5,7 +5,7 @@
 
   const COUNTRY_MAP = {
     canada: "CAN",
-    "united states": "USA"
+    "united states": "USA",
   };
 
   // -------------------------
@@ -26,30 +26,19 @@
       return true;
     }
 
-    const yearFilter = pastShows.querySelector(
-      "#past-shows-year-filter"
-    );
+    const yearFilter = pastShows.querySelector("#past-shows-year-filter");
 
-    const searchInput = pastShows.querySelector(
-      "#past-shows-search"
-    );
+    const searchInput = pastShows.querySelector("#past-shows-search");
 
-    const eventCount = pastShows.querySelector(
-      "#past-shows-event-count"
-    );
+    const eventCount = pastShows.querySelector("#past-shows-event-count");
 
     const eventsContainer = pastShows.querySelector(
-      "#past-shows-events-container"
+      "#past-shows-events-container",
     );
 
     // Make sure all required elements exist before
     // marking the feature as initialized.
-    if (
-      !yearFilter ||
-      !searchInput ||
-      !eventCount ||
-      !eventsContainer
-    ) {
+    if (!yearFilter || !searchInput || !eventCount || !eventsContainer) {
       return false;
     }
 
@@ -63,20 +52,18 @@
 
     async function loadEvents() {
       try {
-        const response = await fetch("https://esmith80.github.io/derinaharvey.com/data/events.json");
+        const response = await fetch(
+          "https://esmith80.github.io/derinaharvey.com/data/events.json",
+        );
 
         if (!response.ok) {
-          throw new Error(
-            `Failed to load events: ${response.status}`
-          );
+          throw new Error(`Failed to load events: ${response.status}`);
         }
 
         const data = await response.json();
 
         if (!Array.isArray(data)) {
-          throw new Error(
-            "Events data is not an array."
-          );
+          throw new Error("Events data is not an array.");
         }
 
         allEvents = data.filter((event) => {
@@ -94,15 +81,11 @@
         setDefaultYear();
         applyFilters();
       } catch (error) {
-        console.warn(
-          "Past shows archive failed to load:",
-          error
-        );
+        console.warn("Past shows archive failed to load:", error);
 
         eventCount.textContent = "";
 
-        eventsContainer.textContent =
-          "Past shows are temporarily unavailable.";
+        eventsContainer.textContent = "Past shows are temporarily unavailable.";
       }
     }
 
@@ -114,17 +97,12 @@
       allEvents.forEach((event) => {
         event.venue = event.venue || {};
 
-        const country =
-          (event.venue.country || "").toLowerCase();
+        const country = (event.venue.country || "").toLowerCase();
 
-        event.venue.countryCode =
-          COUNTRY_MAP[country] || "";
+        event.venue.countryCode = COUNTRY_MAP[country] || "";
       });
 
-      allEvents.sort(
-        (a, b) =>
-          new Date(b.datetime) - new Date(a.datetime)
-      );
+      allEvents.sort((a, b) => new Date(b.datetime) - new Date(a.datetime));
     }
 
     // -------------------------
@@ -135,8 +113,7 @@
       const counts = {};
 
       allEvents.forEach((event) => {
-        const year =
-          new Date(event.datetime).getFullYear();
+        const year = new Date(event.datetime).getFullYear();
 
         counts[year] = (counts[year] || 0) + 1;
       });
@@ -145,12 +122,10 @@
         .map(Number)
         .sort((a, b) => b - a)
         .forEach((year) => {
-          const option =
-            document.createElement("option");
+          const option = document.createElement("option");
 
           option.value = year;
-          option.textContent =
-            `${year} (${counts[year]})`;
+          option.textContent = `${year} (${counts[year]})`;
 
           yearFilter.appendChild(option);
         });
@@ -161,14 +136,11 @@
     // -------------------------
 
     function setDefaultYear() {
-      const currentYear =
-        new Date().getFullYear();
+      const currentYear = new Date().getFullYear();
 
-      const currentYearExists =
-        [...yearFilter.options].some(
-          (option) =>
-            Number(option.value) === currentYear
-        );
+      const currentYearExists = [...yearFilter.options].some(
+        (option) => Number(option.value) === currentYear,
+      );
 
       if (currentYearExists) {
         yearFilter.value = currentYear;
@@ -182,47 +154,37 @@
     function applyFilters() {
       const selectedYear = yearFilter.value;
 
-      const search =
-        searchInput.value.trim().toLowerCase();
+      const search = searchInput.value.trim().toLowerCase();
 
       let filteredEvents = [...allEvents];
 
       if (selectedYear !== "all") {
         filteredEvents = filteredEvents.filter(
           (event) =>
-            new Date(event.datetime).getFullYear() ===
-            Number(selectedYear)
+            new Date(event.datetime).getFullYear() === Number(selectedYear),
         );
       }
 
       if (search) {
-        filteredEvents = filteredEvents.filter(
-          (event) => {
-            const venue =
-              (event.venue?.name || "").toLowerCase();
+        filteredEvents = filteredEvents.filter((event) => {
+          const venue = (event.venue?.name || "").toLowerCase();
 
-            const city =
-              (event.venue?.city || "").toLowerCase();
+          const city = (event.venue?.city || "").toLowerCase();
 
-            const region =
-              (event.venue?.region || "").toLowerCase();
+          const region = (event.venue?.region || "").toLowerCase();
 
-            const country =
-              (event.venue?.country || "").toLowerCase();
+          const country = (event.venue?.country || "").toLowerCase();
 
-            const countryCode =
-              (event.venue?.countryCode || "")
-                .toLowerCase();
+          const countryCode = (event.venue?.countryCode || "").toLowerCase();
 
-            return (
-              venue.includes(search) ||
-              city.includes(search) ||
-              region.includes(search) ||
-              country.includes(search) ||
-              countryCode.includes(search)
-            );
-          }
-        );
+          return (
+            venue.includes(search) ||
+            city.includes(search) ||
+            region.includes(search) ||
+            country.includes(search) ||
+            countryCode.includes(search)
+          );
+        });
       }
 
       render(filteredEvents);
@@ -234,35 +196,28 @@
 
     function render(events) {
       eventCount.textContent =
-        `${events.length} show` +
-        `${events.length === 1 ? "" : "s"}`;
+        `${events.length} show` + `${events.length === 1 ? "" : "s"}`;
 
       if (!events.length) {
-        eventsContainer.textContent =
-          "No matching events.";
+        eventsContainer.textContent = "No matching events.";
 
         return;
       }
 
       const rows = events
         .map((event) => {
-          const date =
-            new Date(
-              event.datetime
-            ).toLocaleDateString("en-CA", {
-              year: "numeric",
-              month: "short",
-              day: "numeric"
-            });
+          const date = new Date(event.datetime).toLocaleDateString("en-CA", {
+            year: "numeric",
+            month: "short",
+            day: "numeric",
+          });
 
-          const venue =
-            event.venue?.name || "";
+          const venue = event.venue?.name || "";
 
           const location = [
             event.venue?.city,
             event.venue?.region,
-            event.venue?.countryCode ||
-              event.venue?.country
+            event.venue?.countryCode || event.venue?.country,
           ]
             .filter(Boolean)
             .join(", ");
@@ -297,15 +252,9 @@
     // Event listeners
     // -------------------------
 
-    yearFilter.addEventListener(
-      "change",
-      applyFilters
-    );
+    yearFilter.addEventListener("change", applyFilters);
 
-    searchInput.addEventListener(
-      "input",
-      applyFilters
-    );
+    searchInput.addEventListener("input", applyFilters);
 
     // -------------------------
     // Start feature
@@ -335,6 +284,6 @@
 
   observer.observe(document.body, {
     childList: true,
-    subtree: true
+    subtree: true,
   });
 })();
