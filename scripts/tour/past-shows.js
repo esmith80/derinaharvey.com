@@ -67,13 +67,14 @@
         }
 
         allEvents = data.filter((event) => {
-          const eventDate = new Date(event.datetime);
+          // Extract date only (YYYY-MM-DD format) for comparison
+          const eventDateString = event.datetime.split('T')[0];
           // Expect an EARLIEST_DATE to be defined directly in Bandzoogle HTML snippet
           if (!window.EARLIEST_DATE) {
             return true; // No date filter: show all available events
           }
 
-          return eventDate >= new Date(window.EARLIEST_DATE);
+          return eventDateString >= window.EARLIEST_DATE;
         });
 
         prepareEvents();
