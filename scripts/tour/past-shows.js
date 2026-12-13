@@ -10,8 +10,6 @@
     "united states": "USA"
   };
 
-  const ARTIST = "Derina Harvey Band";
-  const APP_ID = "917334f106a4bda4f1e090a5092fcb03";
   const EARLIEST_DATE = "2016-01-01";
 
   // -------------------------
@@ -64,37 +62,16 @@
     let allEvents = [];
 
     // -------------------------
-    // Date range
-    // -------------------------
-
-    const yesterday = new Date();
-    yesterday.setDate(yesterday.getDate() - 1);
-
-    const yesterdayString =
-      yesterday.toLocaleDateString("en-CA");
-
-    const dateRange =
-      `${EARLIEST_DATE},${yesterdayString}`;
-
-    // -------------------------
     // Load events
     // -------------------------
 
     async function loadEvents() {
-      const artist = encodeURIComponent(ARTIST);
-
-      // TODO: replace with URL that will return same JSON format as BandsInTown, but hosted elsewhere
-      const url =
-        `https://rest.bandsintown.com/artists/${artist}/events` +
-        `?app_id=${APP_ID}` +
-        `&date=${dateRange}`;
-
       try {
-        const response = await fetch(url);
+        const response = await fetch("../data/events.json");
 
         if (!response.ok) {
           throw new Error(
-            `Bandsintown returned ${response.status}`
+            `Failed to load events: ${response.status}`
           );
         }
 
@@ -102,11 +79,14 @@
 
         if (!Array.isArray(data)) {
           throw new Error(
-            "Bandsintown returned unexpected data."
+            "Events data is not an array."
           );
         }
 
-        allEvents = data;
+        allEvents = data.filter((event) => {
+          const eventDate = new Date(event.datetime);
+          return eventDate >= new Date(EARLIEST_DATE);
+        });
 
         prepareEvents();
         buildYearFilter();
