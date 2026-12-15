@@ -6036,6 +6036,2238 @@
     }
   },
   {
+    "datetime": "2015-12-11T20:00:00",
+    "id": "109281173",
+    "venue": {
+      "city": "Lloydminster",
+      "country": "Canada",
+      "name": "Bluenose Bar & Grill",
+      "postal_code": "T9V 0N9",
+      "region": "AB",
+      "street_address": "5009 51 St"
+    }
+  },
+  {
+    "datetime": "2015-11-21T21:00:00",
+    "id": "109281349",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2015-11-20T20:00:00",
+    "id": "109281172",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2015-11-13T20:00:00",
+    "id": "109281200",
+    "venue": {
+      "city": "Grande Prairie",
+      "country": "Canada",
+      "name": "Tractor Jacks",
+      "postal_code": "T8V 5M6",
+      "region": "AB",
+      "street_address": "11201 100 Ave."
+    }
+  },
+  {
+    "datetime": "2015-11-01T20:00:00",
+    "id": "109281214",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Coors Light Fan Fest, Edmonton",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-10-11T20:00:00",
+    "id": "109281208",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2015-10-03T21:00:00",
+    "id": "109281361",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2015-10-02T20:00:00",
+    "id": "109281213",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2015-08-22T20:00:00",
+    "id": "109281204",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Syncrude Athletic Park, Fort McMurray, AB",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-08-09T20:00:00",
+    "id": "109281198",
+    "venue": {
+      "city": "Marystown",
+      "country": "Canada",
+      "name": "Marystown, NL, Canada",
+      "postal_code": "",
+      "region": "NL",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-08-08T20:00:00",
+    "id": "109281368",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "Shamrock City Pub",
+      "postal_code": "A1C 6E8",
+      "region": "NL",
+      "street_address": "340 Water St"
+    }
+  },
+  {
+    "datetime": "2015-08-07T20:00:00",
+    "id": "109281180",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "Shamrock City Pub",
+      "postal_code": "A1C 6E8",
+      "region": "NL",
+      "street_address": "340 Water St"
+    }
+  },
+  {
+    "datetime": "2015-08-04T20:00:00",
+    "id": "109281194",
+    "venue": {
+      "city": "Grand Bay East",
+      "country": "Canada",
+      "name": "Bruce II Sports Center, Grand Bay East, NL, Canada",
+      "postal_code": "",
+      "region": "NL",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-08-02T23:00:00",
+    "id": "109281336",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "O'Reilly's, St. John's, NL",
+      "postal_code": "",
+      "region": "NL",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-08-02T20:00:00",
+    "id": "109281183",
+    "venue": {
+      "city": "Witless Bay",
+      "country": "Canada",
+      "name": "Recreation Complex, Witless Bay, NL, Canada",
+      "postal_code": "",
+      "region": "NL",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-08-01T20:00:00",
+    "id": "109281243",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "George Street Festival",
+      "postal_code": "A1C 1B8",
+      "region": "NL",
+      "street_address": "George St"
+    }
+  },
+  {
+    "datetime": "2015-08-01T16:30:00",
+    "id": "109281334",
+    "venue": {
+      "city": "Witless Bay",
+      "country": "Canada",
+      "name": "Recreation Complex, Witless Bay, NL, Canada",
+      "postal_code": "",
+      "region": "NL",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-07-25T20:00:00",
+    "id": "109281219",
+    "venue": {
+      "city": "Grande Prairie",
+      "country": "Canada",
+      "name": "South Bear Creek, Grande Prairie, AB",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-07-22T20:00:00",
+    "id": "109281182",
+    "venue": {
+      "city": "Sherwood Park",
+      "country": "Canada",
+      "name": "Festival Place",
+      "postal_code": "T8A 5T2",
+      "region": "AB",
+      "street_address": "100 Festival Way"
+    }
+  },
+  {
+    "datetime": "2015-07-18T20:00:00",
+    "id": "109281179",
+    "venue": {
+      "city": "Fort MacLeod",
+      "country": "Canada",
+      "name": "South Country Fair, Fort MacLeod, Alberta",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-07-10T20:00:00",
+    "id": "109281189",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Fort Edmonton Park, Edmonton, Alberta, CA",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-07-09T16:00:00",
+    "id": "109281333",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Commonwealth Stadium, Edmonton, AB",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-07-05T20:00:00",
+    "id": "109281229",
+    "venue": {
+      "city": "Cape Broyle",
+      "country": "Canada",
+      "name": "Riverside Restaurant & Lounge",
+      "postal_code": "A0A 0G5",
+      "region": "NL",
+      "street_address": "6 Lower Rd"
+    }
+  },
+  {
+    "datetime": "2015-07-04T20:00:00",
+    "id": "109281397",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "O’Reilly’s Irish Newfoundland Pub",
+      "postal_code": "A1C 1M3",
+      "region": "NL",
+      "street_address": "13 George St"
+    }
+  },
+  {
+    "datetime": "2015-07-03T20:00:00",
+    "id": "109281184",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "O’Reilly’s Irish Newfoundland Pub",
+      "postal_code": "A1C 1M3",
+      "region": "NL",
+      "street_address": "13 George St"
+    }
+  },
+  {
+    "datetime": "2015-07-01T20:00:00",
+    "id": "109281207",
+    "venue": {
+      "city": "Paradise",
+      "country": "Canada",
+      "name": "Paradise, NL, CA",
+      "postal_code": "",
+      "region": "NL",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2015-06-06T20:00:00",
+    "id": "109281394",
+    "venue": {
+      "city": "Calgary",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T2V 1A3",
+      "region": "AB",
+      "street_address": "510 Heritage Dr SW"
+    }
+  },
+  {
+    "datetime": "2015-06-05T20:00:00",
+    "id": "109281254",
+    "venue": {
+      "city": "Calgary",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T2V 1A3",
+      "region": "AB",
+      "street_address": "510 Heritage Dr SW"
+    }
+  },
+  {
+    "datetime": "2015-04-25T20:00:00",
+    "id": "109281391",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2015-04-24T20:00:00",
+    "id": "109281206",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2015-03-17T20:00:00",
+    "id": "109281228",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2015-03-14T20:00:00",
+    "id": "109281386",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2015-03-13T20:00:00",
+    "id": "109281185",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2015-03-07T20:00:00",
+    "id": "109281384",
+    "venue": {
+      "city": "Lloydminster",
+      "country": "Canada",
+      "name": "Bluesnose Bar & Grill",
+      "postal_code": "T9V 0N9",
+      "region": "AB",
+      "street_address": "5009 51 St"
+    }
+  },
+  {
+    "datetime": "2015-03-06T20:00:00",
+    "id": "109281196",
+    "venue": {
+      "city": "Lloydminster",
+      "country": "Canada",
+      "name": "Bluesnose Bar & Grill",
+      "postal_code": "T9V 0N9",
+      "region": "AB",
+      "street_address": "5009 51 St"
+    }
+  },
+  {
+    "datetime": "2015-02-20T20:00:00",
+    "id": "109281211",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Century Casino",
+      "postal_code": "T5A 1C3",
+      "region": "AB",
+      "street_address": "13103 Fort Rd"
+    }
+  },
+  {
+    "datetime": "2015-02-15T20:00:00",
+    "id": "109281212",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2015-01-03T20:00:00",
+    "id": "109281378",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "O’Reilly’s Irish Newfoundland Pub",
+      "postal_code": "A1C 1M3",
+      "region": "NL",
+      "street_address": "13 George St"
+    }
+  },
+  {
+    "datetime": "2015-01-02T20:00:00",
+    "id": "109281375",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "O’Reilly’s Irish Newfoundland Pub",
+      "postal_code": "A1C 1M3",
+      "region": "NL",
+      "street_address": "13 George St"
+    }
+  },
+  {
+    "datetime": "2015-01-01T20:00:00",
+    "id": "109281372",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "O’Reilly’s Irish Newfoundland Pub",
+      "postal_code": "A1C 1M3",
+      "region": "NL",
+      "street_address": "13 George St"
+    }
+  },
+  {
+    "datetime": "2014-12-31T20:00:00",
+    "id": "109281181",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "O’Reilly’s Irish Newfoundland Pub",
+      "postal_code": "A1C 1M3",
+      "region": "NL",
+      "street_address": "13 George St"
+    }
+  },
+  {
+    "datetime": "2014-12-20T20:00:00",
+    "id": "109281190",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Private Christmas Party",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2014-11-29T20:00:00",
+    "id": "109281187",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Club NV",
+      "postal_code": "T9H 1L2",
+      "region": "AB",
+      "street_address": "9713 Hardin St"
+    }
+  },
+  {
+    "datetime": "2014-11-15T20:00:00",
+    "id": "109281459",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-11-14T20:00:00",
+    "id": "109281232",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-11-01T20:00:00",
+    "id": "109281235",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Commonwealth Stadium",
+      "postal_code": "T5J2R7",
+      "region": "AB",
+      "street_address": "11000 Stadium Rd"
+    }
+  },
+  {
+    "datetime": "2014-10-25T20:00:00",
+    "id": "109281457",
+    "venue": {
+      "city": "Lloydminster",
+      "country": "Canada",
+      "name": "Bluenose Bar & Grill",
+      "postal_code": "T9V 0N9",
+      "region": "AB",
+      "street_address": "5009 51 St"
+    }
+  },
+  {
+    "datetime": "2014-10-24T20:00:00",
+    "id": "109281215",
+    "venue": {
+      "city": "Lloydminster",
+      "country": "Canada",
+      "name": "Bluenose Bar & Grill",
+      "postal_code": "T9V 0N9",
+      "region": "AB",
+      "street_address": "5009 51 St"
+    }
+  },
+  {
+    "datetime": "2014-10-13T20:00:00",
+    "id": "109281242",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Coors Light Fan Fest, Edmonton",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2014-10-11T20:00:00",
+    "id": "109281453",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-10-10T20:00:00",
+    "id": "109281227",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-09-27T20:00:00",
+    "id": "109281452",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2014-09-26T20:00:00",
+    "id": "109281221",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2014-09-12T20:00:00",
+    "id": "109281192",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Coors Light Fan Fest, Edmonton",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2014-09-06T20:00:00",
+    "id": "109281448",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-09-05T20:00:00",
+    "id": "109281220",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-08-10T20:00:00",
+    "id": "109281239",
+    "venue": {
+      "city": "Cape Broyle",
+      "country": "Canada",
+      "name": "Riverside Restaurant & Lounge, Cape Broyle, NL",
+      "postal_code": "",
+      "region": "NL",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2014-08-09T20:00:00",
+    "id": "109281446",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "O’Reilly’s Irish Newfoundland Pub",
+      "postal_code": "A1C 1M3",
+      "region": "NL",
+      "street_address": "13 George St"
+    }
+  },
+  {
+    "datetime": "2014-08-08T20:00:00",
+    "id": "109281193",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "O’Reilly’s Irish Newfoundland Pub",
+      "postal_code": "A1C 1M3",
+      "region": "NL",
+      "street_address": "13 George St"
+    }
+  },
+  {
+    "datetime": "2014-08-02T23:30:00",
+    "id": "109281440",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "The Public House at YellowBelly Brewery",
+      "postal_code": "A1C 1C4",
+      "region": "NL",
+      "street_address": "1 George Street"
+    }
+  },
+  {
+    "datetime": "2014-08-02T20:00:00",
+    "id": "109281188",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "Main Stage - George Street Festival, St. John's",
+      "postal_code": "",
+      "region": "NL",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2014-08-01T20:00:00",
+    "id": "109281209",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "The Public House at YellowBelly Brewery",
+      "postal_code": "A1C 1C4",
+      "region": "NL",
+      "street_address": "1 George Street"
+    }
+  },
+  {
+    "datetime": "2014-07-19T20:00:00",
+    "id": "109281264",
+    "venue": {
+      "city": "Grande Prairie",
+      "country": "Canada",
+      "name": "South Bear Creek, Grande Prairie, AB, Canada",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2014-07-05T20:00:00",
+    "id": "109281437",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2014-07-04T20:00:00",
+    "id": "109281230",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2014-06-28T20:00:00",
+    "id": "109281436",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-06-27T20:00:00",
+    "id": "109281244",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-06-07T20:00:00",
+    "id": "109281197",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Concordia University of Edmonton",
+      "postal_code": "T5B 4E4",
+      "region": "AB",
+      "street_address": "7128 Ada Blvd NW"
+    }
+  },
+  {
+    "datetime": "2014-05-31T20:00:00",
+    "id": "109281433",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2014-05-30T20:00:00",
+    "id": "109281186",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2014-05-10T20:00:00",
+    "id": "109281432",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-05-09T20:00:00",
+    "id": "109281191",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-04-26T20:00:00",
+    "id": "109281234",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Citadel Theatre",
+      "postal_code": "T5J 3C6",
+      "region": "AB",
+      "street_address": "9828 101A Ave NW"
+    }
+  },
+  {
+    "datetime": "2014-04-05T20:00:00",
+    "id": "109281430",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2014-04-04T20:00:00",
+    "id": "109281195",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2014-03-29T21:00:00",
+    "id": "109281335",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Casino Edmonton",
+      "postal_code": "T6C 4A5",
+      "region": "AB",
+      "street_address": "7055 Argyll Rd NW"
+    }
+  },
+  {
+    "datetime": "2014-03-17T20:00:00",
+    "id": "109281224",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2014-03-15T20:00:00",
+    "id": "109281425",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2014-03-14T20:00:00",
+    "id": "109281233",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2014-03-08T20:00:00",
+    "id": "109281421",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-03-07T20:00:00",
+    "id": "109281255",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-02-22T20:00:00",
+    "id": "109281419",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2014-02-21T20:00:00",
+    "id": "109281205",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2014-02-15T20:00:00",
+    "id": "109281415",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2014-02-14T20:00:00",
+    "id": "109281202",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-12-31T20:00:00",
+    "id": "109281258",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2013-12-28T20:00:00",
+    "id": "109281983",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2013-12-27T20:00:00",
+    "id": "109281238",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2013-11-23T20:00:00",
+    "id": "109281223",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Brixx Bar & Grill",
+      "postal_code": "T5J 0V6",
+      "region": "AB",
+      "street_address": "10030 102 St NW"
+    }
+  },
+  {
+    "datetime": "2013-11-16T20:00:00",
+    "id": "109281989",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-11-15T20:00:00",
+    "id": "109281272",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-10-19T20:00:00",
+    "id": "109281992",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-10-18T20:00:00",
+    "id": "109281247",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-10-05T20:00:00",
+    "id": "109281991",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2013-10-04T20:00:00",
+    "id": "109281237",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2013-09-21T20:00:00",
+    "id": "109281990",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-09-20T20:00:00",
+    "id": "109281251",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-08-17T20:00:00",
+    "id": "109281981",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-08-16T20:00:00",
+    "id": "109281259",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-07-25T20:00:00",
+    "id": "109281240",
+    "venue": {
+      "city": "St. John's",
+      "country": "Canada",
+      "name": "Shamrock City Pub",
+      "postal_code": "A1C 6E8",
+      "region": "NL",
+      "street_address": "340 Water St"
+    }
+  },
+  {
+    "datetime": "2013-07-06T20:00:00",
+    "id": "109281984",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2013-07-05T20:00:00",
+    "id": "109281226",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2013-06-29T20:00:00",
+    "id": "109281225",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Commonwealth Stadium",
+      "postal_code": "T5J2R7",
+      "region": "AB",
+      "street_address": "11000 Stadium Rd"
+    }
+  },
+  {
+    "datetime": "2013-06-15T20:00:00",
+    "id": "109281979",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-06-14T20:00:00",
+    "id": "109281203",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-04-20T20:00:00",
+    "id": "109281987",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-04-19T20:00:00",
+    "id": "109281241",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-04-06T20:00:00",
+    "id": "109281988",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2013-04-05T20:00:00",
+    "id": "109281250",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2013-03-23T20:00:00",
+    "id": "109281980",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2013-03-22T20:00:00",
+    "id": "109281265",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2013-03-17T20:00:00",
+    "id": "109281246",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2013-03-16T20:00:00",
+    "id": "109281985",
+    "venue": {
+      "city": "Grande Prairie",
+      "country": "Canada",
+      "name": "Great Northern Casino",
+      "postal_code": "T8V 7R2",
+      "region": "AB",
+      "street_address": "10910 107 Ave"
+    }
+  },
+  {
+    "datetime": "2013-03-15T20:00:00",
+    "id": "109281210",
+    "venue": {
+      "city": "Grande Prairie",
+      "country": "Canada",
+      "name": "Great Northern Casino",
+      "postal_code": "T8V 7R2",
+      "region": "AB",
+      "street_address": "10910 107 Ave"
+    }
+  },
+  {
+    "datetime": "2013-02-16T20:00:00",
+    "id": "109281982",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-02-15T20:00:00",
+    "id": "109281218",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-01-19T20:00:00",
+    "id": "109281986",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2013-01-18T20:00:00",
+    "id": "109281261",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-12-31T20:00:00",
+    "id": "109281201",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-12-29T20:00:00",
+    "id": "109281619",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-12-28T20:00:00",
+    "id": "109281257",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-12-01T20:00:00",
+    "id": "109281621",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2012-11-30T20:00:00",
+    "id": "109281245",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Rose & Crown Pub",
+      "postal_code": "T5J 3G1",
+      "region": "AB",
+      "street_address": "10235 101 St NW"
+    }
+  },
+  {
+    "datetime": "2012-11-17T20:00:00",
+    "id": "109281628",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-11-16T20:00:00",
+    "id": "109281273",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-11-03T20:00:00",
+    "id": "109281626",
+    "venue": {
+      "city": "Calgary",
+      "country": "Canada",
+      "name": "Atlantic Trap & Gill",
+      "postal_code": "T2G 0A4",
+      "region": "AB",
+      "street_address": "3828 Macleod Trl SW"
+    }
+  },
+  {
+    "datetime": "2012-11-02T20:00:00",
+    "id": "109281252",
+    "venue": {
+      "city": "Calgary",
+      "country": "Canada",
+      "name": "Atlantic Trap & Gill",
+      "postal_code": "T2G 2R2",
+      "region": "AB",
+      "street_address": "3828 Macleod Trl"
+    }
+  },
+  {
+    "datetime": "2012-10-13T20:00:00",
+    "id": "109281629",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-10-12T20:00:00",
+    "id": "109281262",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-10-06T20:00:00",
+    "id": "109281625",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2012-10-05T20:00:00",
+    "id": "109281269",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2012-09-15T20:00:00",
+    "id": "109281620",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-09-14T20:00:00",
+    "id": "109281249",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-08-18T20:00:00",
+    "id": "109281623",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-08-17T20:00:00",
+    "id": "109281253",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-07-14T20:00:00",
+    "id": "109281617",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-07-13T20:00:00",
+    "id": "109281231",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-07-07T20:00:00",
+    "id": "109281624",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2012-07-06T20:00:00",
+    "id": "109281267",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2012-07-01T20:00:00",
+    "id": "109281217",
+    "venue": {
+      "city": "Leduc",
+      "country": "Canada",
+      "name": "Lede Park, Leduc, Alberta, Canada",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2012-06-23T20:00:00",
+    "id": "109281630",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-06-22T20:00:00",
+    "id": "109281256",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-05-19T20:00:00",
+    "id": "109281631",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-05-18T20:00:00",
+    "id": "109281248",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-05-12T20:00:00",
+    "id": "109281632",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2012-05-11T20:00:00",
+    "id": "109281275",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2012-04-21T20:00:00",
+    "id": "109281633",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-04-20T20:00:00",
+    "id": "109281236",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-03-24T20:00:00",
+    "id": "109281618",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2012-03-23T20:00:00",
+    "id": "109281266",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2012-03-17T20:00:00",
+    "id": "109281622",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-03-16T20:00:00",
+    "id": "109281271",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-02-18T20:00:00",
+    "id": "109281627",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-02-17T20:00:00",
+    "id": "109281268",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-01-14T20:00:00",
+    "id": "109281636",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2012-01-13T20:00:00",
+    "id": "109281263",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-12-17T20:00:00",
+    "id": "109281539",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-12-16T20:00:00",
+    "id": "109281270",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-11-26T20:00:00",
+    "id": "109281536",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-11-25T20:00:00",
+    "id": "109281274",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-11-17T20:00:00",
+    "id": "109281216",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Century Casino",
+      "postal_code": "T5A 1C3",
+      "region": "AB",
+      "street_address": "13103 Fort Rd"
+    }
+  },
+  {
+    "datetime": "2011-10-29T20:00:00",
+    "id": "109281260",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-10-28T20:00:00",
+    "id": "109281529",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-09-24T20:00:00",
+    "id": "109281540",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-09-23T20:00:00",
+    "id": "109281532",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-09-17T21:00:00",
+    "id": "109281537",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2011-09-16T21:00:00",
+    "id": "109281517",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2011-08-27T20:00:00",
+    "id": "109281542",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-08-26T20:00:00",
+    "id": "109281523",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-07-02T21:00:00",
+    "id": "109281541",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-07-01T21:00:00",
+    "id": "109281526",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-07-01T19:00:00",
+    "id": "109281518",
+    "venue": {
+      "city": "Leduc",
+      "country": "Canada",
+      "name": "William F. Lede Park",
+      "postal_code": "T9E 5S6",
+      "region": "AB",
+      "street_address": "4524 47 Ave"
+    }
+  },
+  {
+    "datetime": "2011-06-25T20:00:00",
+    "id": "109281533",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-06-24T20:00:00",
+    "id": "109281530",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-06-19T20:00:00",
+    "id": "109281519",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill, Edmonton, Alberta, Canada",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2011-05-14T20:00:00",
+    "id": "109281524",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-05-13T20:00:00",
+    "id": "109281521",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-05-07T21:15:00",
+    "id": "109281531",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Catalyst Theatre",
+      "postal_code": "T5J 3C6",
+      "region": "AB",
+      "street_address": "9828 101A Ave NW"
+    }
+  },
+  {
+    "datetime": "2011-04-16T20:00:00",
+    "id": "109281535",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-04-15T20:00:00",
+    "id": "109281538",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-04-08T20:00:00",
+    "id": "109281527",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "O'Byrne's Irish Pub",
+      "postal_code": "T6E 2A7",
+      "region": "AB",
+      "street_address": "10616 82 Ave NW"
+    }
+  },
+  {
+    "datetime": "2011-04-07T20:00:00",
+    "id": "109281522",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "O'Byrne's Irish Pub",
+      "postal_code": "T6E 2A7",
+      "region": "AB",
+      "street_address": "10616 82 Ave NW"
+    }
+  },
+  {
+    "datetime": "2011-03-12T20:00:00",
+    "id": "109281520",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-03-11T20:00:00",
+    "id": "109281528",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-03-10T20:00:00",
+    "id": "109281525",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-03-05T21:00:00",
+    "id": "109281534",
+    "venue": {
+      "city": "Fort McMurray",
+      "country": "Canada",
+      "name": "Paddy McSwiggins",
+      "postal_code": "T9K 1Y1",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
     "datetime": "2011-03-04T21:00:00",
     "id": "108505516",
     "venue": {
@@ -6044,7 +8276,55 @@
       "name": "Paddy McSwiggins",
       "postal_code": "T9K 1Y1",
       "region": "AB",
-      "street_address": ""
+      "street_address": "320 Thickwood Blvd"
+    }
+  },
+  {
+    "datetime": "2011-02-19T20:00:00",
+    "id": "109281999",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-02-18T20:00:00",
+    "id": "109281997",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-01-29T20:00:00",
+    "id": "109281995",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2011-01-28T20:00:00",
+    "id": "109281994",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
     }
   }
 ]
