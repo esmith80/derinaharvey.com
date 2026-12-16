@@ -4074,9 +4074,9 @@
       "city": "Calgary",
       "country": "Canada",
       "name": "Atlantic Trap and Gill",
-      "postal_code": "",
+      "postal_code": "T2V 1A3",
       "region": "AB",
-      "street_address": ""
+      "street_address": "510 Heritage Dr SW"
     }
   },
   {
@@ -4229,10 +4229,10 @@
     "venue": {
       "city": "Edmonton",
       "country": "Canada",
-      "name": "The Atlantic Trap & Gill",
-      "postal_code": "",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
       "region": "AB",
-      "street_address": ""
+      "street_address": "7704 104st NW"
     }
   },
   {
@@ -4673,10 +4673,10 @@
     "venue": {
       "city": "Calgary",
       "country": "Canada",
-      "name": "Atlantic Trap & Gill",
-      "postal_code": "",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T2V 1A3",
       "region": "AB",
-      "street_address": ""
+      "street_address": "510 Heritage Dr SW"
     }
   },
   {
@@ -4685,10 +4685,10 @@
     "venue": {
       "city": "Calgary",
       "country": "Canada",
-      "name": "Atlantic Trap & Gill",
-      "postal_code": "",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T2V 1A3",
       "region": "AB",
-      "street_address": ""
+      "street_address": "510 Heritage Dr SW"
     }
   },
   {
@@ -5105,10 +5105,10 @@
     "venue": {
       "city": "Edmonton",
       "country": "Canada",
-      "name": "The Atlantic Trap & Gill",
-      "postal_code": "",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
       "region": "AB",
-      "street_address": ""
+      "street_address": "7704 104st NW"
     }
   },
   {
@@ -5225,10 +5225,10 @@
     "venue": {
       "city": "Edmonton",
       "country": "Canada",
-      "name": "The Atlantic Trap & Gill",
-      "postal_code": "",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
       "region": "AB",
-      "street_address": ""
+      "street_address": "7704 104st NW"
     }
   },
   {
@@ -5477,10 +5477,10 @@
     "venue": {
       "city": "Edmonton",
       "country": "Canada",
-      "name": "The Atlantic Trap & Gill",
-      "postal_code": "",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
       "region": "AB",
-      "street_address": ""
+      "street_address": "7704 104st NW"
     }
   },
   {
@@ -5849,10 +5849,10 @@
     "venue": {
       "city": "Edmonton",
       "country": "Canada",
-      "name": "The Atlantic Trap & Gill",
-      "postal_code": "",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
       "region": "AB",
-      "street_address": ""
+      "street_address": "7704 104st NW"
     }
   },
   {
@@ -8129,10 +8129,10 @@
     "venue": {
       "city": "Edmonton",
       "country": "Canada",
-      "name": "Atlantic Trap and Gill, Edmonton, Alberta, Canada",
-      "postal_code": "",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
       "region": "AB",
-      "street_address": ""
+      "street_address": "7704 104st NW"
     }
   },
   {
@@ -8318,6 +8318,198 @@
   {
     "datetime": "2011-01-28T20:00:00",
     "id": "109281994",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2010-12-31T20:00:00",
+    "id": "109293492",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "O'Byrne's Irish Pub",
+      "postal_code": "T6E 2A7",
+      "region": "AB",
+      "street_address": "10616 82 Ave NW"
+    }
+  },
+  {
+    "datetime": "2010-12-04T20:00:00",
+    "id": "109293579",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2010-12-03T20:00:00",
+    "id": "109293508",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2010-11-20T20:00:00",
+    "id": "109293568",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2010-11-19T20:00:00",
+    "id": "109293448",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2010-11-14T20:00:00",
+    "id": "109293452",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Blues on Whyte",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2010-10-23T20:00:00",
+    "id": "109293557",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2010-10-22T20:00:00",
+    "id": "109293449",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2010-10-09T20:00:00",
+    "id": "109293554",
+    "venue": {
+      "city": "Sherwood Park",
+      "country": "Canada",
+      "name": "Caffrey's In The Park",
+      "postal_code": "T8B 1M1",
+      "region": "AB",
+      "street_address": "99 Wye Rd #1"
+    }
+  },
+  {
+    "datetime": "2010-10-08T20:00:00",
+    "id": "109293454",
+    "venue": {
+      "city": "Sherwood Park",
+      "country": "Canada",
+      "name": "Caffrey's In The Park",
+      "postal_code": "T8B 1M1",
+      "region": "AB",
+      "street_address": "99 Wye Rd #1"
+    }
+  },
+  {
+    "datetime": "2010-09-25T20:00:00",
+    "id": "109293549",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2010-09-24T20:00:00",
+    "id": "109293451",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "T6E 4C5",
+      "region": "AB",
+      "street_address": "7704 104st NW"
+    }
+  },
+  {
+    "datetime": "2010-09-23T20:00:00",
+    "id": "109293447",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Atlantic Trap and Gill",
+      "postal_code": "",
+      "region": "AB",
+      "street_address": ""
+    }
+  },
+  {
+    "datetime": "2010-09-03T20:00:00",
+    "id": "109293545",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "O'Byrne's Irish Pub",
+      "postal_code": "T6E 2A7",
+      "region": "AB",
+      "street_address": "10616 82 Ave NW"
+    }
+  },
+  {
+    "datetime": "2010-09-02T20:00:00",
+    "id": "109293450",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "O'Byrne's Irish Pub",
+      "postal_code": "T6E 2A7",
+      "region": "AB",
+      "street_address": "10616 82 Ave NW"
+    }
+  },
+  {
+    "datetime": "2010-08-26T20:00:00",
+    "id": "109293453",
     "venue": {
       "city": "Edmonton",
       "country": "Canada",
