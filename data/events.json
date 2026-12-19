@@ -468,18 +468,6 @@
     }
   },
   {
-    "datetime": "2026-03-13T19:00:00",
-    "id": "107225435",
-    "venue": {
-      "city": "Sandpoint",
-      "country": "United States",
-      "name": "The Hive",
-      "postal_code": "83864",
-      "region": "ID",
-      "street_address": "207 N 1st Ave"
-    }
-  },
-  {
     "datetime": "2026-03-11T19:00:00",
     "id": "107467597",
     "venue": {
