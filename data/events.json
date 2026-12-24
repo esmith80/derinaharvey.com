@@ -1,5 +1,17 @@
 [
   {
+    "datetime": "2026-12-23T21:00:00",
+    "id": "109246277",
+    "venue": {
+      "city": "Edmonton",
+      "country": "Canada",
+      "name": "Tibb's Eve with Derina (Solo)",
+      "postal_code": "T5J 1Y7",
+      "region": "AB",
+      "street_address": "10041 104 St NW"
+    }
+  },
+  {
     "datetime": "2026-12-06T19:30:00",
     "id": "108897666",
     "venue": {
